@@ -1,3 +1,3 @@
 #!/bin/bash
-echo "Hello,Git!"
+echo "Hey awesome,Git!"
 echo "welcome to learn git!"
